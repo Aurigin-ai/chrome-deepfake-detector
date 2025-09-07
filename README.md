@@ -2,6 +2,8 @@
 
 🤖 A Chrome extension that detects AI-generated (deepfake) audio in real-time using advanced AI detection technology.
 
+![AI Audio Deepfake Detector](thumbnail.png)
+
 ## Overview
 
 In an era where generative AI has become incredibly sophisticated and widespread, distinguishing between real and AI-generated content has become increasingly challenging. This Chrome extension helps you identify whether audio content playing in your browser tab is likely human-generated or AI-generated (deepfake).
