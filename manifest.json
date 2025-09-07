@@ -1,0 +1,17 @@
+{
+    "manifest_version": 3,
+    "name": "AI Audio Deepfake Detector",
+    "version": "1.0",
+    "description": "Detects AI-generated (deepfake) audio in the current tab in real-time.",
+    "permissions": [
+      "tabCapture"
+    ],
+    "host_permissions": [
+      "https://aurigin.ai/*"
+    ],
+    "action": {
+      "default_popup": "popup.html",
+      "default_icon": "icon.png"
+    }
+  }
+  

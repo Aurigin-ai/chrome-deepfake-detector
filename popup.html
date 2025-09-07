@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>AI Audio Deepfake Detector</title>
+    <link rel="stylesheet" href="popup.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div class="container">
+      <!-- Header -->
+      <div class="header">
+        <div class="logo">
+          <div class="logo-icon">🤖</div>
+          <h1>Deepfake Detector</h1>
+        </div>
+        <p class="subtitle">AI-powered audio authenticity analysis</p>
+      </div>
+
+      <!-- Main Content -->
+      <div class="content">
+        <!-- Scan Button -->
+        <button id="scanBtn" class="scan-button">
+          <div class="button-content">
+            <svg class="scan-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+              <polyline points="3.27,6.96 12,12.01 20.73,6.96"></polyline>
+              <line x1="12" y1="22.08" x2="12" y2="12"></line>
+            </svg>
+            <span class="button-text">Analyze Audio</span>
+          </div>
+          <div class="button-loading hidden">
+            <div class="spinner"></div>
+            <span>Analyzing...</span>
+          </div>
+        </button>
+
+        <!-- Status Display -->
+        <div id="status" class="status-message hidden">
+          <div class="status-icon">🎯</div>
+          <p></p>
+        </div>
+
+        <!-- Result Display -->
+        <div id="result" class="result-card hidden">
+          <div class="result-header">
+            <div class="result-icon"></div>
+            <h3 class="result-title"></h3>
+          </div>
+          <div class="result-content">
+            <div class="confidence-bar">
+              <div class="confidence-fill"></div>
+            </div>
+            <p class="confidence-text"></p>
+            <div class="result-details"></div>
+          </div>
+        </div>
+
+        <!-- Instructions -->
+        <div class="instructions">
+          <h4>How it works:</h4>
+          <ul>
+            <li>Captures 5 seconds of audio from the active tab</li>
+            <li>Analyzes using advanced AI detection</li>
+            <li>Shows authenticity results with confidence scores</li>
+          </ul>
+        </div>
+
+        <!-- Aurigin Branding -->
+        <div class="branding">
+          <p class="branding-text">Made with ❤️ by</p>
+          <img src="aurigin_logo_black.png" alt="Aurigin" class="aurigin-logo">
+        </div>
+      </div>
+    </div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
